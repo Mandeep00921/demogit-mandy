@@ -1,0 +1,1 @@
+This is a Git repository that is created to learn GIT
